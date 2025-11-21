@@ -1,0 +1,37 @@
+## Build outputs
+bin/
+obj/
+[Bb]uild/
+
+## Visual Studio / IDE
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## NuGet
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.assets.json
+project.fragment.lock.json
+artifacts/
+
+## Tests and logs
+TestResults/
+*.coverage
+*.coveragexml
+*.log
+
+## dotnet tooling
+*.local.json
+
+## Transient database files
+*.db-shm
+*.db-wal
+*.sqlite-shm
+*.sqlite-wal
